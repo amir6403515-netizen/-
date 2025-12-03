@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحه خانه | amir.1.4.4.6</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body class="neon-cyan-magenta">
+    
+    <div id="page-transition-overlay">
+        <div class="loader-circle"></div>
+        <p class="neon-text">بارگذاری...</p>
+    </div>
+
+    <div id="cursor-dot" class="cursor-dot"></div>
+    <button id="scroll-to-top" class="neon-button-gear" data-sound-click="click2">▲</button>
+    <div id="scroll-indicator"></div>
+
+    <div id="navbar-placeholder"></div>
+
+    <button id="open-settings" class="neon-button-gear">⚙️</button>
+    <div id="settings-panel" class="settings-panel glassmorphism">
+        <button id="close-settings" class="neon-button-close" data-sound-click="click3">×</button>
+        <h3>تنظیمات سایت</h3>
+        <h4>تم سایت</h4>
+        <div class="theme-selector">
+            <button id="theme-cyan" data-theme="neon-cyan-magenta" title="Cyan-Magenta"></button>
+            <button id="theme-purple" data-theme="cyber-purple" title="Cyber Purple"></button>
+            <button id="theme-green" data-theme="light-green" title="Light Green"></button>
+            <button id="theme-orange" data-theme="fiery-orange" title="Fiery Orange"></button>
+            <button id="theme-blue" data-theme="deep-blue" title="Deep Blue"></button>
+            <button id="theme-gold" data-theme="sunrise-gold" title="Sunrise Gold"></button>
+            <button id="theme-white" data-theme="bright-white" title="Bright White"></button>
+            <button id="theme-red" data-theme="hazard-red" title="Hazard Red"></button>
+            <button id="theme-slime" data-theme="slime-green" title="Slime Green"></button>
+            <button id="theme-gray" data-theme="glitch-gray" title="Glitch Gray"></button>
+        </div>
+        <h4>امکانات پیشرفته</h4>
+        <div class="setting-group"><p>صداها:</p><label class="switch"><input type="checkbox" id="sound-toggle" checked><span class="slider round"></span></label></div>
+        <div class="setting-group"><p>افکت ذرات (Particles):</p><label class="switch"><input type="checkbox" id="particles-toggle" checked><span class="slider round"></span></label></div>
+        <div class="setting-group"><p>پارالاکس (حرکت):</p><label class="switch"><input type="checkbox" id="parallax-toggle" checked><span class="slider round"></span></label></div>
+        <div class="setting-group"><p>افکت موس:</p><label class="switch"><input type="checkbox" id="cursor-toggle" checked><span class="slider round"></span></label></div>
+    </div>
+
+
+    <main>
+        <section id="profile-header" style="text-align: center; padding-top: 30px; margin-bottom: 50px;">
+            <img src="https://static.cdn.asset.aparat.com/avt/55954496-9416-l__8149.jpg" alt="عکس نمایه" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary-color); box-shadow: 0 0 15px var(--primary-color);">
+            <h2 class="neon-text" style="margin-top: 10px;">امیر نصرت زهی (amir.1.4.4.6)</h2>
+        </section>
+
+        <section id="hero-section" class="hero-section">
+            <div class="hero-slider-container">
+                <div class="slide active" style="background-image: url('https://picsum.photos/id/1040/1200/500');">
+                    <div class="hero-content parallax-element" data-depth="0.3">
+                        <h1 class="neon-text">به دنیای جلوه‌های بصری من خوش آمدید</h1>
+                        <p class="tagline">من <span id="typewriter-text"></span> هستم.</p>
+                        <a href="portfolio.html" class="neon-button" data-sound-click="click1" data-sound-hover="hover1">مشاهده پورتفولیو</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('https://picsum.photos/id/1050/1200/500');">
+                    <div class="hero-content parallax-element" data-depth="0.3">
+                        <h1 class="neon-text">انیمیشن‌های سه‌بعدی و سایبرپانک</h1>
+                        <p class="tagline">خلق تصاویری فراتر از واقعیت.</p>
+                        <a href="services.html" class="neon-button" data-sound-click="click1" data-sound-hover="hover1">سفارش پروژه</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats-section" class="section-page glassmorphism">
+            <h2 class="section-title neon-text-dark">آمار و دستاوردها</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <p class="counter neon-text" data-target="150">0</p>
+                    <p>پروژه تکمیل شده</p>
+                </div>
+                <div class="stat-card">
+                    <p class="counter neon-text" data-target="98">0</p>
+                    <p>رضایت مشتریان (%)</p>
+                </div>
+                <div class="stat-card">
+                    <p class="counter neon-text" data-target="8">0</p>
+                    <p>سال سابقه</p>
+                </div>
+            </div>
+            
+            <h2 class="section-title neon-text-dark" style="margin-top: 50px;">مهارت‌های فنی</h2>
+            <div id="skills-container" class="skills-container">
+                <div class="skill">
+                    <p>موشن گرافیک (After Effects)</p>
+                    <div class="progress-bar-container glassmorphism">
+                        <div class="progress-bar" data-width="95%"></div>
+                        <span class="skill-percentage" data-percent="95">0%</span>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>تدوین و ویرایش (Premiere Pro)</p>
+                    <div class="progress-bar-container glassmorphism">
+                        <div class="progress-bar" data-width="90%"></div>
+                        <span class="skill-percentage" data-percent="90">0%</span>
+                    </div>
+                </div>
+                <div class="skill">
+                    <p>طراحی سه بعدی (Blender/C4D)</p>
+                    <div class="progress-bar-container glassmorphism">
+                        <div class="progress-bar" data-width="80%"></div>
+                        <span class="skill-percentage" data-percent="80">0%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="timeline-section" class="section-page">
+            <h2 class="section-title neon-text">تایم‌لاین کاری</h2>
+            <div class="timeline">
+                <div class="timeline-item right parallax-element" data-depth="0.1">
+                    <div class="timeline-content glassmorphism">
+                        <h3 class="neon-text">آغاز فعالیت حرفه‌ای</h3>
+                        <p class="date">سال ۱۳۹۵</p>
+                        <p>شروع به یادگیری نرم‌افزارهای Adobe و تمرکز بر ادیت ویدیو.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left parallax-element" data-depth="0.1">
+                    <div class="timeline-content glassmorphism">
+                        <h3 class="neon-text">تخصص در موشن گرافیک</h3>
+                        <p class="date">سال ۱۳۹۸</p>
+                        <p>کسب تخصص در طراحی موشن گرافیک و جلوه‌های بصری نئونی.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right parallax-element" data-depth="0.1">
+                    <div class="timeline-content glassmorphism">
+                        <h3 class="neon-text">تأسیس استودیوی مستقل</h3>
+                        <p class="date">سال ۱۴۰۱</p>
+                        <p>شروع به کار بر روی پروژه‌های بزرگ و بین‌المللی به صورت مستقل.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 amir.1.4.4.6 | All rights reserved.</p>
+        <p class="copyright-text">تمام حقوق این سایت مطعلق به سازنده ی سایت یعنی امیر نصرت زهی می باشند و هرگونه فعالیت غیر قانونی پیگرد قانونی دارد</p>
+    </footer>
+
+    <div id="neon-popup" class="neon-popup">
+        <span class="popup-close">×</span>
+        <h4 class="neon-text">اطلاعیه مهم!</h4>
+        <p>برای بهترین تجربه، لطفاً هدفون خود را وصل کرده و صداها را فعال کنید.</p>
+    </div>
+    
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">×</span>
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="پروژه">
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+</body>
+</html>

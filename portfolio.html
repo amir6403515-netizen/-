@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پورتفولیو | amir.1.4.4.6</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body class="neon-cyan-magenta">
+
+    <div id="page-transition-overlay">
+        <div class="loader-circle"></div>
+        <p class="neon-text">بارگذاری...</p>
+    </div>
+    <div id="cursor-dot" class="cursor-dot"></div>
+    <button id="scroll-to-top" class="neon-button-gear" data-sound-click="click2">▲</button>
+    <div id="scroll-indicator"></div>
+    <div id="navbar-placeholder"></div>
+    <button id="open-settings" class="neon-button-gear">⚙️</button>
+    <div id="settings-panel" class="settings-panel glassmorphism">
+        </div>
+
+    <main>
+        <section id="portfolio-section" class="section-page">
+            <h1 class="section-title neon-text">پروژه‌های اخیر</h1>
+            <p class="tagline">مروری بر بهترین آثار موشن گرافیک، سه‌بعدی و جلوه‌های نئونی.</p>
+
+            <div class="filter-buttons">
+                <button class="neon-button active" data-filter="all" data-sound-click="click1">همه</button>
+                <button class="neon-button" data-filter="motion" data-sound-click="click1">موشن گرافیک</button>
+                <button class="neon-button" data-filter="3d" data-sound-click="click1">سه بعدی</button>
+                <button class="neon-button" data-filter="edit" data-sound-click="click1">تدوین</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item glassmorphism" data-category="motion">
+                    <img src="https://picsum.photos/id/1018/400/300" alt="لوگو موشن نئونی">
+                    <div class="overlay">
+                        <h4>لوگو موشن نئونی</h4>
+                        <p>دسته: موشن گرافیک</p>
+                        <small>کلیک کنید تا بزرگتر ببینید</small>
+                    </div>
+                </div>
+                <div class="gallery-item glassmorphism" data-category="3d">
+                    <img src="https://picsum.photos/id/1041/400/300" alt="صحنه سایبرپانک">
+                    <div class="overlay">
+                        <h4>صحنه سایبرپانک</h4>
+                        <p>دسته: سه بعدی</p>
+                    </div>
+                </div>
+                <div class="gallery-item glassmorphism" data-category="edit">
+                    <img src="https://picsum.photos/id/1062/400/300" alt="تریلر سینمایی">
+                    <div class="overlay">
+                        <h4>تریلر سینمایی</h4>
+                        <p>دسته: تدوین</p>
+                    </div>
+                </div>
+                <div class="gallery-item glassmorphism" data-category="motion">
+                    <img src="https://picsum.photos/id/1074/400/300" alt="اینترو کانال">
+                    <div class="overlay">
+                        <h4>اینترو کانال</h4>
+                        <p>دسته: موشن گرافیک</p>
+                    </div>
+                </div>
+                <div class="gallery-item glassmorphism" data-category="3d">
+                    <img src="https://picsum.photos/id/1084/400/300" alt="رندر NFT">
+                    <div class="overlay">
+                        <h4>رندر NFT</h4>
+                        <p>دسته: سه بعدی</p>
+                    </div>
+                </div>
+                <div class="gallery-item glassmorphism" data-category="edit">
+                    <img src="https://picsum.photos/id/1031/400/300" alt="هایلایت گیمینگ">
+                    <div class="overlay">
+                        <h4>هایلایت گیمینگ</h4>
+                        <p>دسته: تدوین</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 amir.1.4.4.6 | All rights reserved.</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">×</span>
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="پروژه">
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+</body>
+</html>

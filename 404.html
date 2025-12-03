@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خطای سیستم | 404</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* استایل اختصاصی فقط برای صفحه ۴۰۴ */
+        body { overflow: hidden; }
+        #matrix-canvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; opacity: 0.3; }
+        .error-content {
+            height: 100vh; display: flex; flex-direction: column;
+            justify-content: center; align-items: center; text-align: center;
+        }
+        .glitch-large { font-size: 8em; font-weight: bold; position: relative; }
+    </style>
+</head>
+<body class="neon-cyan-magenta">
+
+    <div id="cursor-dot" class="cursor-dot"></div>
+    <canvas id="matrix-canvas"></canvas>
+
+    <div class="error-content">
+        <h1 class="glitch-large neon-text">404</h1>
+        <h2 style="margin-bottom: 20px;">صفحه مورد نظر در سیستم پیدا نشد!</h2>
+        <p style="color: var(--secondary-color); margin-bottom: 40px;">به نظر می‌رسد در ماتریکس گم شده‌اید...</p>
+        <a href="index.html" class="neon-button" data-sound-click="click1">بازگشت به پایگاه (خانه)</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
